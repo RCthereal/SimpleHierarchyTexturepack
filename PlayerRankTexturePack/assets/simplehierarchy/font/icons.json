@@ -1,9 +1,9 @@
 
 {
   "providers": [
-    {
+        {
       "type": "bitmap",
-      "file": "simplehierarchy:textures/font/helper.png",
+      "file": "simplehierarchy:font/default.png",
       "height": 8,
       "ascent": 7,
       "chars": [
@@ -12,7 +12,7 @@
     },
     {
       "type": "bitmap",
-      "file": "simplehierarchy:textures/font/develeoper.png",
+      "file": "simplehierarchy:font/helper.png",
       "height": 8,
       "ascent": 7,
       "chars": [
@@ -21,11 +21,20 @@
     },
     {
       "type": "bitmap",
-      "file": "simplehierarchy:textures/font/admin.png",
+      "file": "simplehierarchy:font/develeoper.png",
       "height": 8,
       "ascent": 7,
       "chars": [
         "\uE003"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/admin.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\uE004"
       ]
     }
   ]
