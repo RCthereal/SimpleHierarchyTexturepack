@@ -36,6 +36,216 @@
       "chars": [
         "\uE004"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank1.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE010"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank2.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE011"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank3.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE012"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank4.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE013"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank5.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE014"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank6.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE015"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank7.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE016"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank8.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE017"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank9.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE018"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank10.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE019"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank11.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE01A"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank12.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE01B"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank13.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE01C"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank14.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE01D"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank15.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE01E"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank16.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE01F"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank17.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE020"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank18.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE021"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank19.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE022"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank20.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE023"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank21.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE024"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank22.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE025"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank23.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE026"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank24.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE027"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank25.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE028"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank26.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE029"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank27.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE02A"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank28.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE02B"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank29.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE02C"]
+    },
+    {
+      "type": "bitmap",
+      "file": "simplehierarchy:font/thunder_rank/thunder_rank30.png",
+      "height": 16,
+      "ascent": 13,
+      "chars": ["\uE02D"]
     }
   ]
 }
